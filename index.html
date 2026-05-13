@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>A Special Message For You 💌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ========== LOGIN PAGE ========== -->
+    <div id="login-page" class="page">
+        <div class="overlay"></div>
+        <div class="login-container">
+            <div class="lock-icon">💌</div>
+            <h1>A Secret Awaits You</h1>
+            <p class="subtitle">Enter the password to unlock</p>
+            <input type="password" id="password" placeholder="Enter password..." autocomplete="off">
+            <button id="login-btn">Open ✨</button>
+            <p id="error-msg" class="error-msg">❌ Wrong password. Try again.</p>
+        </div>
+    </div>
+
+    <!-- ========== MAIN PAGE ========== -->
+    <div id="main-page" class="page hidden">
+        <div class="overlay overlay-main"></div>
+        <div class="hearts-container" id="hearts-container"></div>
+        <div class="confession-container">
+            <div id="confession-text" class="confession-title"></div>
+            <div class="divider" id="divider"></div>
+            <div class="message-box" id="message-box">
+                <div class="click-prompt" id="click-prompt">
+                    <span class="tap-icon">💌</span>
+                    <span>Click on this</span>
+                    <span class="tap-icon">💌</span>
+                </div>
+                <div class="inner-message" id="inner-message">
+                    <p>It's been one year since I saw you for the first time — 24.02.25, 10:47 PM, a Monday I can never forget.</p>
+                    <p>Maybe for you it was just another normal day, but for me, it became a memory that never faded. I never had the courage to tell you how deeply I felt, and now all I carry are silent thoughts and unspoken feelings.</p>
+                    <p>365 days have passed, yet not a single day went by without your name crossing my mind. You may no longer be part of my Instagram, my chats, or my daily life, but somewhere inside my heart, you still exist quietly — like a story unfinished, yet unforgettable.</p>
+                    <p>Some people enter your life only for a moment, but stay in your soul forever. Maybe we were never meant to be, maybe destiny had different plans for us, but what I felt was always real.</p>
+                    <p>It's strange how one small moment can hold an entire year of emotions. Since the day I saw you, my heart unknowingly chose you without asking me first. Every little thing reminds me of you, and every memory still feels as alive as it did that night.</p>
+                    <p class="signature">25.02.26, 10:47 PM — exactly one year later.</p>
+                    <p>And even now, my heart still carries your name silently.</p>
+                    <p>I don't know what destiny has written for us.</p>
+                    <p>But I know this:</p>
+                    <p>Loving you silently has been the most constant part of my days. 💔</p>
+                    <p class="love-line">Aur aaj finally tumse ek baat poochna chahti hu…</p>
+                    <p class="final-line">Kya tum mere first aur last love banoge?</p>
+                    <p class="final-line">Meri aakhri saans tak… ❤️</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== AUDIO ========== -->
+    <audio id="background-music" loop preload="auto">
+        <source
+            src="Aaja_Piya_Tohe_Pyar_Doon__A_Legendary_Bollywood_Song_-_Lyrical___Lata___Rajesh_Khanna___Asha_Parekh(256k).mp3"
+            type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
